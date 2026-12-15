@@ -7,6 +7,7 @@ import { aniwaveStrategy } from "./aniwave";
 import { banimeStrategy } from "./banime";
 import { hianimeStrategy } from "./hianime";
 import { kaaStrategy } from "./kaa";
+import { kotoplayStrategy } from "./kotoplay";
 import { miruroStrategy } from "./miruro";
 import { miruroV2Strategy } from "./miruro-v2";
 import { myanimexStrategy } from "./myanimex";
@@ -21,6 +22,7 @@ export const strategies = [
     aniwatchStrategy,
     reanimeStrategy,
     kaaStrategy,
+    kotoplayStrategy,
     miruroStrategy,
     myanimexStrategy,
     miruroV2Strategy,
