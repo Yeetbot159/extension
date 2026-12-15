@@ -16,7 +16,7 @@ export const ALLOWED_COVER_DOMAINS = [
     "cdn.myanimelist.net",
     "image.tmdb.org",
     "img.anili.st",
-    "img.animeunity.cv",
+    "artworks.thetvdb.com",
     "img.saturncdn.net",
     // Site owned image hosts
     "cdn.anipixcdn.co",
@@ -30,7 +30,6 @@ export const ALLOWED_COVER_DOMAINS = [
     "ani.nz",
     "ani.vg",
     "ani.pm",
-    "aniworld.to",
 ];
 
 // biome-ignore lint/suspicious/noControlCharactersInRegex: stripping control characters from scraped metadata is the point of this regex

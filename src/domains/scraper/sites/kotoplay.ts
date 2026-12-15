@@ -100,12 +100,14 @@ function getEpisodeTitle(slug: string, episode: number): string | null {
 }
 
 const kotoplayStrategy: AnimeSite = {
-    displayName: "KotoPlay",
+    displayName: "Aniyan",
     domains: [
         "kotoplay.to",
         "www.kotoplay.to",
         "kotoplay.tv",
         "www.kotoplay.tv",
+        "aniyan.to",
+        "www.aniyan.to",
     ],
     iframe_src: ["vidwish.live", "vidtube.site", "megaplay.buzz"],
 
@@ -128,6 +130,13 @@ const kotoplayStrategy: AnimeSite = {
             ".at-whead[data-slug]",
         );
         if (watchHeading && watchHeading.dataset.slug !== match[1]) {
+            return { title: null, episode: null, coverUrl: null };
+        }
+
+        const seriesInfo = document.querySelector<HTMLElement>(
+            ".watch-information[data-series-slug]",
+        );
+        if (seriesInfo && seriesInfo.dataset.seriesSlug !== match[1]) {
             return { title: null, episode: null, coverUrl: null };
         }
 
