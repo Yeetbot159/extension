@@ -27,6 +27,7 @@ export const ALLOWED_COVER_DOMAINS = [
     "kaa.lt",
     "voir-anime.to",
     "anipm.pk",
+    "anipm.pl",
     "ani.nz",
     "ani.vg",
     "ani.pm",
