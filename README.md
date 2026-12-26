@@ -15,8 +15,8 @@ A lightweight, standalone browser extension that shows the anime you are watchin
 
 <!-- DOWNLOADS:START -->
 ![GitHub Downloads](https://img.shields.io/badge/github_downloads-0-blue?style=flat&labelColor=555555)
-![Firefox Weekly Downloads](https://img.shields.io/badge/firefox_weekly_downloads-7-blue?style=flat&labelColor=555555)
-![Firefox Active Users](https://img.shields.io/badge/firefox_active_users-49-blue?style=flat&labelColor=555555)
+![Firefox Weekly Downloads](https://img.shields.io/badge/firefox_weekly_downloads-6-blue?style=flat&labelColor=555555)
+![Firefox Active Users](https://img.shields.io/badge/firefox_active_users-47-blue?style=flat&labelColor=555555)
 <!-- DOWNLOADS:END -->
 
 <p align=center>
